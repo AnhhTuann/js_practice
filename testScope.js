@@ -1,3 +1,5 @@
+//Bài 1: Phạm vi của biến
+
 function testScope() {
   if (true) {
     var x = "tôi là var";

@@ -1,3 +1,4 @@
+//Bài 2: Số học và NaN
 let sum = 0.1 + 0.2;
 console.log(sum); // Kết quả sẽ là 0.30000000000000004, không phải 0.3
 // Cách 1: Dùng Number.EPSILON (sai số cho phép nhỏ nhất)
